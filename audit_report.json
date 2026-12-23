@@ -1,0 +1,1042 @@
+{
+  "last_run": {
+    "timestamp": "2026-12-23T11:37:02.442142+00:00",
+    "status": "completed",
+    "companies": {
+      "total": 358,
+      "successful_scrapes": 293,
+      "failed_scrapes": 65,
+      "scrape_methods": {
+        "ats_api": 22,
+        "html": 269,
+        "playwright": 2,
+        "unknown": 0
+      },
+      "failure_breakdown": {
+        "403": 24,
+        "Network exception: ConnectionError": 5,
+        "SPA": 8,
+        "LinkedIn": 6,
+        "429": 11,
+        "Network exception: SSLError": 2,
+        "HTTP error 247": 1,
+        "HTTP error 400": 1,
+        "Timeout": 5,
+        "HTTP error 491": 1,
+        "HTTP error 502": 1
+      },
+      "broken_404": []
+    },
+    "filtering": {
+      "candidate_links_found": 459,
+      "unseen_candidates": 426,
+      "skipped_short_description": 0,
+      "rejected_excessive_min_yoe": 179,
+      "rejected_location_gate": 83,
+      "rejected_closed_posting": 3,
+      "playwright_detail_fetch_cap_hits": 0
+    },
+    "location_rejected_sample": [
+      {
+        "company": "Buildots",
+        "title": "Schedule Integration Specialist Full-time London, UK Read more",
+        "page_location": "London, GB",
+        "url": "https://buildots.com/careers/E7.67A/"
+      },
+      {
+        "company": "EY ISRAEL",
+        "title": "Learn about AI-empowered career experiences at EY",
+        "page_location": "Select your locationLocal sites / Select your location",
+        "url": "https://www.ey.com/en_gl/careers/ai"
+      },
+      {
+        "company": "Fullpath",
+        "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+        "page_location": "Location Type (from Google maps) / Country/Region",
+        "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+      },
+      {
+        "company": "intuit",
+        "title": "Software Engineering",
+        "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+        "url": "https://www.intuit.com/careers/teams/software-engineering/"
+      },
+      {
+        "company": "intuit",
+        "title": "Data Science",
+        "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+        "url": "https://www.intuit.com/careers/teams/data-science/"
+      }
+    ],
+    "yoe_rejected_sample": [
+      {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "GenAI Security Researcher (UK)",
+        "matched_phrase": "3+ years of",
+        "url": "https://alice.io/positions/position-89_579"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "AI Child Safety Researcher",
+        "matched_phrase": "Minimum 5 years of",
+        "url": "https://alice.io/positions/position-38_576"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "AI Full-stack Engineer",
+        "matched_phrase": "5+ years",
+        "url": "https://alice.io/positions/position-fe_474"
+      },
+      {
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "GenAI Security Researcher",
+        "matched_phrase": "5+ years of hands-on",
+        "url": "https://alice.io/positions/position-8c_47a"
+      }
+    ],
+    "spa_failures_sample": [
+      {
+        "company": "Amazon",
+        "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Elbit Systems Ltd",
+        "url": "https://elbitsystemscareer.com/jobs/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Haat",
+        "url": "https://careers.haat.delivery/open-positions",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "Kendago",
+        "url": "https://www.kendago.com/career/",
+        "reason": "No job links found after rendering"
+      },
+      {
+        "company": "intel",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
+        "reason": "No job links found after rendering"
+      }
+    ],
+    "ai": {
+      "batches_sent": 21,
+      "http_429_count": 0,
+      "circuit_breaker_triggered": false,
+      "approved_jobs": [
+        {
+          "company": "Aman Group",
+          "title": "דרוש/ה מפתח/ת Siebel CRM",
+          "url": "https://www.aman.co.il/careers/%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%aa%d7%95%d7%9b%d7%a0%d7%94/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-siebel-crm/",
+          "location": "מרכז, Israel",
+          "experience": "Entry/junior-friendly or unstated experience level for Siebel CRM developer role in Israel.",
+          "text_snippet": "הזדמנות להשתלב בצוות פיתוח ולעבוד על מערכת Siebel CRM בארגון גדול! התפקיד כולל אפיון, פיתוח ותחזוקה של תהליכי שירות ומכירה במערכת Siebel CRM. פיתוח מסכים, תהליכים עסקיים, תסריטים וממשקים בין מערכות. יישום דרישות עסקיות ועבודה מול גורמים עסקיים וטכנולוגיים. ביצוע בדיקות יחידה, ליווי בדיקות וטיפול בתקלות בסביבת Production. השתתפות באפיון ובתכנון פתרונות טכנולוגיים."
+        },
+        {
+          "company": "apple",
+          "title": "Formal Verification student",
+          "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
+          "location": "Haifa / Herzliya, Israel",
+          "experience": "Student position (Formal Verification student), perfectly matching 0-2 YOE.",
+          "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo"
+        },
+        {
+          "company": "apple",
+          "title": "Formal Verification student",
+          "url": "https://jobs.apple.com/en-il/details/200697678-0865/formal-verification-student?team=HRDWR",
+          "location": "Herzliya / Haifa",
+          "experience": "Student role accepting students/graduates with 0-2 YOE",
+          "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHerzliya, Tel Aviv District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-0865\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain?"
+        },
+        {
+          "company": "apple",
+          "title": "Camera System Student",
+          "url": "https://jobs.apple.com/en-il/details/200697196-0865/camera-system-student?team=HRDWR",
+          "location": "Herzliya",
+          "experience": "Student role accepting students/graduates with 0-2 YOE",
+          "text_snippet": "Camera System Student - Jobs at Apple\nBack to search results\nCamera System Student\nHerzliya, Tel Aviv District, Israel\nHardware\nSubmit Resume\nSummary\nPosted:\nDec 01, 2026\nRole Number:\n200697196-0865\nApple designs consumer electronics that have touched millions and changed the way people interact with electronic devices around the world.\nThe Camera Architecture group at Apple develops camera-based sensing systems such as the revolutionary True Depth camera that powers FaceID and the eye tracking system on Apple Vision Pro.\nThis multi-disciplinary group of engineers is responsible for architectu"
+        },
+        {
+          "company": "apple",
+          "title": "Junior Design Verification Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200696958-1451/junior-design-verification-engineer?team=HRDWR",
+          "location": "Haifa / Herzliya",
+          "experience": "Junior role accepting entry-level candidates with 0-2 YOE",
+          "text_snippet": "Junior Design Verification Engineer - Jobs at Apple\nBack to search results\nJunior Design Verification Engineer\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nNov 29, 2026\nRole Number:\n200696958-1451\nIn this visible role, you will be responsible for defining DV methodologies, test-bench infrastructure, and for project execution for the next generation Apple high-speed interfaces to enable groundbreaking I/O connectivity solutions for Apple product lines.\nYou will have regular interaction w"
+        },
+        {
+          "company": "apple",
+          "title": "Junior Design Verification Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200696958-0865/junior-design-verification-engineer?team=HRDWR",
+          "location": "Herzliya / Haifa",
+          "experience": "Junior role accepting entry-level candidates with 0-2 YOE",
+          "text_snippet": "Junior Design Verification Engineer - Jobs at Apple\nBack to search results\nJunior Design Verification Engineer\nHerzliya, Tel Aviv District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nNov 29, 2026\nRole Number:\n200696958-0865\nIn this visible role, you will be responsible for defining DV methodologies, test-bench infrastructure, and for project execution for the next generation Apple high-speed interfaces to enable groundbreaking I/O connectivity solutions for Apple product lines.\nYou will have regular interac"
+        },
+        {
+          "company": "Daylight",
+          "title": "AI Engineer, CTO Office",
+          "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4526535009",
+          "location": "Tel Aviv",
+          "experience": "No years requirement specified, focuses on building with AI and shipping products.",
+          "text_snippet": "<div class=\"content-intro\"><p>Daylight combines an AI-native security platform with human security expertise to detect, investigate, and respond to cyber threats. Its agents and security engineers work within each customer’s environment, adapting to their systems, workflows, and priorities to deliver security operations that fit how their teams work. Customers can choose a fully managed, co-managed, or forward-deployed model, scaling security operations without taking on more tools or operational overhead. To date, Daylight has raised $120 million from Goldman Sachs Alternatives, Bain Capital,"
+        },
+        {
+          "company": "Earnix",
+          "title": "Automation Engineer - Student Position Ramat Gan, Israel",
+          "url": "https://earnix.com/career/fd.573/automation-engineer-student-position/",
+          "location": "Ramat Gan",
+          "experience": "Student position requiring no prior professional experience",
+          "text_snippet": "Automation Engineer - Student Position | Earnix\nSearch\nSearch\nEarnix\nToggle Navigation\nWhy Earnix?\nToggle Navigation\nWhat We Enable\nInnovative Operations\nPricing and Rating Excellence\nDynamic Decisioning\nCustomer Engagement\nIntelligent IT\nHow We Do It\nOur Technology\nAIOS\nOur Analytics\nApproach & Impact\nResearch & Innovation\nTrust Center\nFeatured Post\nTurn Every Insurance Customer Interaction into Smarter Decisions\nProducts\nToggle Navigation\nProducts\nEnterprise Rating Engine\nPricing\nUnderwriting\nCustomer Engagement\nFeatured Capabilities\nEarnix Copilot\nFiling Accelerator\nEarnix Price-It for Guid"
+        },
+        {
+          "company": "high lander",
+          "title": "Software Engineer",
+          "url": "https://www.highlander.io/software-engineer",
+          "location": "Tel Aviv",
+          "experience": "Multi-level opening starting from junior engineers",
+          "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy"
+        },
+        {
+          "company": "Mobileye",
+          "title": "AI Algorithm Engineer - Vision Localization Group",
+          "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+          "location": "Ramat Gan, Israel",
+          "experience": "2+ years of experience (minimum 2 years, which is within 0-2 YOE range)",
+          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Algorithm Developer Student",
+          "url": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2",
+          "location": "Jerusalem, Israel",
+          "experience": "Student role, 2-3 semesters left until graduation",
+          "text_snippet": "Are you passionate about cutting-edge technology, data-driven decision-making, and making a real impact on road safety?\nJoin our innovative team and help power the next generation of smart automotive lighting systems.\nAs an Algorithm Developer Student, you’ll take part in developing innovative algorithms for advanced automotive technologies, working on real-world challenges that combine software engineering, problem-solving, and data-driven development. You will contribute to the design, implementation, testing, and optimization of algorithms that power cutting-edge driver assistance and auton"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Data & ML Engineer",
+          "url": "https://jobs.eu.lever.co/mobileye/1e12a744-eebb-45a4-b4e0-22555c82e0c2",
+          "location": "Ramat Gan, Israel",
+          "experience": "2+ years of hands-on experience in software or data engineering (minimum 2 years)",
+          "text_snippet": "Mobileye’s Hawkeye team develops advanced close-range 3D perception technology for autonomous vehicles, enabling safe automated parking and low-speed maneuvers in challenging environments. We build multi-camera deep learning systems to provide precise and reliable understanding of the vehicle’s surroundings.\nWe are looking for a Data & ML Engineer to develop and optimize the data infrastructure supporting our deep learning models. In this role, you will build scalable pipelines and tools for processing images, videos, and geometric data, as well as evaluating model outputs. Working closely wit"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Deep Learning Algorithm Developer",
+          "url": "https://jobs.eu.lever.co/mobileye/c359a528-8058-4393-818b-52e162418a58",
+          "location": "Ramat Gan, Israel",
+          "experience": "B.Sc. or M.Sc. with no minimum years of experience specified",
+          "text_snippet": "The road algorithm team is responsible for the critical and challenging task of detecting the drivable lanes on the road. We focus on Deep Learning algorithms, classical Computer Vision and Geometric Modeling algorithms.\nWe are looking for an Algorithm Developer to help us advance our technology and push the boundaries of what's possible in autonomous driving.\n\\n\nWhat will your job look like:\nDevelop and optimize computer vision and deep learning algorithms to accelerate data generation and labeling workflows for autonomous driving.\nApply both classical computer vision techniques and modern de"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
+          "url": "https://jobs.eu.lever.co/mobileye/be730214-2c22-4acf-aff9-422fb6823f3e",
+          "location": "Jerusalem, Israel",
+          "experience": "M.Sc. Graduate, entry-level graduate position with no minimum years of experience",
+          "text_snippet": "We are looking for an\nM.Sc.\nGraduate Deep Learning Algorithm Developer\nto join one of our teams developing\nperception technologies for autonomous driving\n.\nOur group tackles diverse challenges — from\nobject detection\nand\nscene understanding\nto\n3D perception\n— using large-scale, real-world in-house datasets and\nstate-of-the-art deep learning models\n.\n\\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data"
+        },
+        {
+          "company": "Mobileye",
+          "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
+          "url": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
+          "location": "Ramat Gan, Israel",
+          "experience": "Outstanding graduate / entry-level algorithm developer",
+          "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+        },
+        {
+          "company": "Logica-it",
+          "title": "מפתח/ת תוכנה",
+          "url": "https://logica-it.com/jobs/22148308/",
+          "location": "ירושלים",
+          "experience": "Allows academic students starting from 2nd year or equivalent training",
+          "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
+        },
+        {
+          "company": "IBM",
+          "title": "Research LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab Internship Be'Er Sheva, IL",
+          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
+          "location": "Be'Er Sheva, Israel",
+          "experience": "MSC/PHD Student Position / Internship",
+          "text_snippet": "At IBM Research, you will work alongside experienced researchers on real technological challenges at the cutting edge of AI. You'll gain hands-on experience, build in-demand technical and professional skills, and contribute to meaningful projects in a collaborative, team-based environment.\n\n We are seeking a student to join the IBM Research lab in Beer Sheva and help us build the next generation of AI: Granite Switch. Build AI models like you build software.\n\n Our work is open source: [1] https://github.com/generative-computing/granite-switch\n\n In this role, you will train and evaluate LLM ada"
+        }
+      ],
+      "rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "url": "https://alice.io/positions/position-89_579",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "url": "https://alice.io/positions/position-38_576",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "url": "https://alice.io/positions/position-fe_474",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "url": "https://alice.io/positions/position-8c_47a",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "apple",
+          "title": "Firmware Bluetooth Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+          "location": "Haifa",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "ASIC Logic Design Engineer for Wireless Group",
+          "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "apple",
+          "title": "Machine Learning Data Researcher - Q",
+          "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+          "location": "Haifa",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        },
+        {
+          "company": "apple",
+          "title": "BT MAC System Engineer",
+          "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+          "location": "Herzliya",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of"
+        }
+      ],
+      "final_approved_count": 17
+    },
+    "demoted_false_positives": [],
+    "conclusions": "ריצת הזחילה הניבה תוצאות טובות עם 293 סריקות מוצלחות מתוך 358 חברות, אך נרשמו צווארי בקבוק משמעותיים: 65 כשלונות סריקה (בעיקר שגיאות 403 וחסימות SPA כמו באמזון, אינטל ואלביט), וכן סינון גבוה מאוד של 179 משרות עקב דרישות ניסיון ו-83 משרות עקב שער מיקום (למשל משרות בחו״ל שזוהו בטעות או עמודים גלובליים).",
+    "recommendations": [
+      "יש לשפר את מנגנון הטיפול בדפי SPA וחסימות 403 (הגורמות לאובדן חברות גדולות כמו אינטל ואמזון) באמצעות שילוב טוב יותר של Playwright ורוטציית User-Agents.",
+      "יש לחדד את סינון שער המיקום (Location Gate) כדי למנוע מראש סריקה של עמודים כלליים (כגון עמודי קריירה גלובליים של EY ו-Intuit) המייצרים עומס מיותר.",
+      "מומלץ לבحון את דוגמאות הדחייה של ניסיון (כגון משרות שדרשו 3+ שנים) כדי לוודא שאלגוריתם ה-AI אינו פוסל בטעות משרות פתוחות המוכנות להתפשר על פחות שנות ניסיון."
+    ],
+    "second_judge": [
+      {
+        "job_index": 1,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת פיתוח Siebel CRM במרכז, מתאימה לדרישות התפקיד והניסיון."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת סטודנט בחיפה/הרצליה (Formal Verification student), תואם 0-2 שנות ניסיון."
+      },
+      {
+        "job_index": 3,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת סטודנט נוספת לאימות פורמלי בחיפה/הרצליה, תואם דרישות."
+      },
+      {
+        "job_index": 4,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת סטודנט (Camera System Student) בהרצליה, תואם 0-2 שנות ניסיון."
+      },
+      {
+        "job_index": 5,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת Junior Design Verification Engineer בחיפה/הרצליה, מתאימה לג'וניורים."
+      },
+      {
+        "job_index": 6,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת Junior Design Verification Engineer נוספת בהרצליה/חיפה, מתאימה לג'וניורים."
+      },
+      {
+        "job_index": 7,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת AI Engineer בתל אביב ללא דרישת ניסיון מינימלית גבוהה, תואם טווח 0-2."
+      },
+      {
+        "job_index": 8,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת סטודנט באוטומציה (Automation Engineer - Student) ברמת גן."
+      },
+      {
+        "job_index": 9,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת פיתוח תוכנה בתל אביב הפתוחה גם לג'וניורים במסגרת משרה רב-דרגתית."
+      },
+      {
+        "job_index": 10,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת AI Algorithm Engineer במובלאיי הדורשת 2 שנות ניסיון (גבול עליון של הטווח המותר)."
+      },
+      {
+        "job_index": 11,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת סטודנט לפיתוח אלגוריתמים במובלאיי בירושלים."
+      },
+      {
+        "job_index": 12,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת Data & ML Engineer במובלאיי ברמת גן הדורשת 2 שנות ניסיון."
+      },
+      {
+        "job_index": 13,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת Deep Learning Algorithm Developer במובלאיי ברמת גן ללא דרישת ניסיון מינימלית."
+      },
+      {
+        "job_index": 14,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת בוגר תואר שני (M.Sc. Graduate) לפיתוח אלגוריתמים במובלאיי בירושלים."
+      },
+      {
+        "job_index": 15,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "Record": "Approved",
+        "reason": "משרת בוגר מצטיין לפיתוח אלגוריתמים במובלאיי ברמת גן."
+      },
+      {
+        "job_index": 16,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "משרת מפתח/ת תוכנה בירושלים הפתוחה לסטודנטים משנה ב' ומעלה."
+      },
+      {
+        "job_index": 17,
+        "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": true,
+        "reason": "התמחות מחקר לסטודנט לתואר שני/שלישי בבאר שבע (IBM Research)."
+      }
+    ],
+    "audit_status": "completed"
+  },
+  "runs": [
+    {
+      "timestamp": "2026-12-23T11:37:02.442142+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 293,
+        "failed_scrapes": 65,
+        "scrape_methods": {
+          "ats_api": 22,
+          "html": 269,
+          "playwright": 2,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "SPA": 8,
+          "LinkedIn": 6,
+          "429": 11,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "HTTP error 400": 1,
+          "Timeout": 5,
+          "HTTP error 491": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 459,
+        "unseen_candidates": 426,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 179,
+        "rejected_location_gate": 83,
+        "rejected_closed_posting": 3,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Schedule Integration Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        },
+        {
+          "company": "intuit",
+          "title": "Data Science",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/data-science/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "intel",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh&locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf1013563ba9174bf817fcd&jobFamilyGroup=ace7a3d23b7e01a0544279031a0ec85c",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 21,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "Aman Group",
+            "title": "דרוש/ה מפתח/ת Siebel CRM",
+            "url": "https://www.aman.co.il/careers/%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%aa%d7%95%d7%9b%d7%a0%d7%94/%d7%93%d7%a8%d7%95%d7%a9-%d7%94-%d7%9e%d7%a4%d7%aa%d7%97-%d7%aa-siebel-crm/",
+            "location": "מרכז, Israel",
+            "experience": "Entry/junior-friendly or unstated experience level for Siebel CRM developer role in Israel.",
+            "text_snippet": "הזדמנות להשתלב בצוות פיתוח ולעבוד על מערכת Siebel CRM בארגון גדול! התפקיד כולל אפיון, פיתוח ותחזוקה של תהליכי שירות ומכירה במערכת Siebel CRM. פיתוח מסכים, תהליכים עסקיים, תסריטים וממשקים בין מערכות. יישום דרישות עסקיות ועבודה מול גורמים עסקיים וטכנולוגיים. ביצוע בדיקות יחידה, ליווי בדיקות וטיפול בתקלות בסביבת Production. השתתפות באפיון ובתכנון פתרונות טכנולוגיים."
+          },
+          {
+            "company": "apple",
+            "title": "Formal Verification student",
+            "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
+            "location": "Haifa / Herzliya, Israel",
+            "experience": "Student position (Formal Verification student), perfectly matching 0-2 YOE.",
+            "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo"
+          },
+          {
+            "company": "apple",
+            "title": "Formal Verification student",
+            "url": "https://jobs.apple.com/en-il/details/200697678-0865/formal-verification-student?team=HRDWR",
+            "location": "Herzliya / Haifa",
+            "experience": "Student role accepting students/graduates with 0-2 YOE",
+            "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHerzliya, Tel Aviv District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-0865\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain?"
+          },
+          {
+            "company": "apple",
+            "title": "Camera System Student",
+            "url": "https://jobs.apple.com/en-il/details/200697196-0865/camera-system-student?team=HRDWR",
+            "location": "Herzliya",
+            "experience": "Student role accepting students/graduates with 0-2 YOE",
+            "text_snippet": "Camera System Student - Jobs at Apple\nBack to search results\nCamera System Student\nHerzliya, Tel Aviv District, Israel\nHardware\nSubmit Resume\nSummary\nPosted:\nDec 01, 2026\nRole Number:\n200697196-0865\nApple designs consumer electronics that have touched millions and changed the way people interact with electronic devices around the world.\nThe Camera Architecture group at Apple develops camera-based sensing systems such as the revolutionary True Depth camera that powers FaceID and the eye tracking system on Apple Vision Pro.\nThis multi-disciplinary group of engineers is responsible for architectu"
+          },
+          {
+            "company": "apple",
+            "title": "Junior Design Verification Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696958-1451/junior-design-verification-engineer?team=HRDWR",
+            "location": "Haifa / Herzliya",
+            "experience": "Junior role accepting entry-level candidates with 0-2 YOE",
+            "text_snippet": "Junior Design Verification Engineer - Jobs at Apple\nBack to search results\nJunior Design Verification Engineer\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nNov 29, 2026\nRole Number:\n200696958-1451\nIn this visible role, you will be responsible for defining DV methodologies, test-bench infrastructure, and for project execution for the next generation Apple high-speed interfaces to enable groundbreaking I/O connectivity solutions for Apple product lines.\nYou will have regular interaction w"
+          },
+          {
+            "company": "apple",
+            "title": "Junior Design Verification Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200696958-0865/junior-design-verification-engineer?team=HRDWR",
+            "location": "Herzliya / Haifa",
+            "experience": "Junior role accepting entry-level candidates with 0-2 YOE",
+            "text_snippet": "Junior Design Verification Engineer - Jobs at Apple\nBack to search results\nJunior Design Verification Engineer\nHerzliya, Tel Aviv District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nNov 29, 2026\nRole Number:\n200696958-0865\nIn this visible role, you will be responsible for defining DV methodologies, test-bench infrastructure, and for project execution for the next generation Apple high-speed interfaces to enable groundbreaking I/O connectivity solutions for Apple product lines.\nYou will have regular interac"
+          },
+          {
+            "company": "Daylight",
+            "title": "AI Engineer, CTO Office",
+            "url": "https://job-boards.greenhouse.io/daylightsecurity/jobs/4526535009",
+            "location": "Tel Aviv",
+            "experience": "No years requirement specified, focuses on building with AI and shipping products.",
+            "text_snippet": "<div class=\"content-intro\"><p>Daylight combines an AI-native security platform with human security expertise to detect, investigate, and respond to cyber threats. Its agents and security engineers work within each customer’s environment, adapting to their systems, workflows, and priorities to deliver security operations that fit how their teams work. Customers can choose a fully managed, co-managed, or forward-deployed model, scaling security operations without taking on more tools or operational overhead. To date, Daylight has raised $120 million from Goldman Sachs Alternatives, Bain Capital,"
+          },
+          {
+            "company": "Earnix",
+            "title": "Automation Engineer - Student Position Ramat Gan, Israel",
+            "url": "https://earnix.com/career/fd.573/automation-engineer-student-position/",
+            "location": "Ramat Gan",
+            "experience": "Student position requiring no prior professional experience",
+            "text_snippet": "Automation Engineer - Student Position | Earnix\nSearch\nSearch\nEarnix\nToggle Navigation\nWhy Earnix?\nToggle Navigation\nWhat We Enable\nInnovative Operations\nPricing and Rating Excellence\nDynamic Decisioning\nCustomer Engagement\nIntelligent IT\nHow We Do It\nOur Technology\nAIOS\nOur Analytics\nApproach & Impact\nResearch & Innovation\nTrust Center\nFeatured Post\nTurn Every Insurance Customer Interaction into Smarter Decisions\nProducts\nToggle Navigation\nProducts\nEnterprise Rating Engine\nPricing\nUnderwriting\nCustomer Engagement\nFeatured Capabilities\nEarnix Copilot\nFiling Accelerator\nEarnix Price-It for Guid"
+          },
+          {
+            "company": "high lander",
+            "title": "Software Engineer",
+            "url": "https://www.highlander.io/software-engineer",
+            "location": "Tel Aviv",
+            "experience": "Multi-level opening starting from junior engineers",
+            "text_snippet": "Software Engineer | High Lander\ntop of page\nBook a Demo >\nSoftware Engineer\nLocation: Tel-Aviv (full-time, hybrid)\nAbout High Lander\nHigh Lander provides drone fleet and uncrewed traffic management software solutions to clients around the world. Our platforms empower people to take full advantage of drone technology while providing authorities with the tools they need to maintain safety in the sky.\nWe Are Hiring\nWe are hiring a Software Engineer, All Levels.\nThis is a multi level opening - from junior engineers to senior engineers.\nThis role is ideal for someone who can reason about complex sy"
+          },
+          {
+            "company": "Mobileye",
+            "title": "AI Algorithm Engineer - Vision Localization Group",
+            "url": "https://jobs.eu.lever.co/mobileye/d85072cf-3d47-4c42-a760-2c691af6093b",
+            "location": "Ramat Gan, Israel",
+            "experience": "2+ years of experience (minimum 2 years, which is within 0-2 YOE range)",
+            "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Algorithm Developer Student",
+            "url": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2",
+            "location": "Jerusalem, Israel",
+            "experience": "Student role, 2-3 semesters left until graduation",
+            "text_snippet": "Are you passionate about cutting-edge technology, data-driven decision-making, and making a real impact on road safety?\nJoin our innovative team and help power the next generation of smart automotive lighting systems.\nAs an Algorithm Developer Student, you’ll take part in developing innovative algorithms for advanced automotive technologies, working on real-world challenges that combine software engineering, problem-solving, and data-driven development. You will contribute to the design, implementation, testing, and optimization of algorithms that power cutting-edge driver assistance and auton"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Data & ML Engineer",
+            "url": "https://jobs.eu.lever.co/mobileye/1e12a744-eebb-45a4-b4e0-22555c82e0c2",
+            "location": "Ramat Gan, Israel",
+            "experience": "2+ years of hands-on experience in software or data engineering (minimum 2 years)",
+            "text_snippet": "Mobileye’s Hawkeye team develops advanced close-range 3D perception technology for autonomous vehicles, enabling safe automated parking and low-speed maneuvers in challenging environments. We build multi-camera deep learning systems to provide precise and reliable understanding of the vehicle’s surroundings.\nWe are looking for a Data & ML Engineer to develop and optimize the data infrastructure supporting our deep learning models. In this role, you will build scalable pipelines and tools for processing images, videos, and geometric data, as well as evaluating model outputs. Working closely wit"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Deep Learning Algorithm Developer",
+            "url": "https://jobs.eu.lever.co/mobileye/c359a528-8058-4393-818b-52e162418a58",
+            "location": "Ramat Gan, Israel",
+            "experience": "B.Sc. or M.Sc. with no minimum years of experience specified",
+            "text_snippet": "The road algorithm team is responsible for the critical and challenging task of detecting the drivable lanes on the road. We focus on Deep Learning algorithms, classical Computer Vision and Geometric Modeling algorithms.\nWe are looking for an Algorithm Developer to help us advance our technology and push the boundaries of what's possible in autonomous driving.\n\\n\nWhat will your job look like:\nDevelop and optimize computer vision and deep learning algorithms to accelerate data generation and labeling workflows for autonomous driving.\nApply both classical computer vision techniques and modern de"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
+            "url": "https://jobs.eu.lever.co/mobileye/be730214-2c22-4acf-aff9-422fb6823f3e",
+            "location": "Jerusalem, Israel",
+            "experience": "M.Sc. Graduate, entry-level graduate position with no minimum years of experience",
+            "text_snippet": "We are looking for an\nM.Sc.\nGraduate Deep Learning Algorithm Developer\nto join one of our teams developing\nperception technologies for autonomous driving\n.\nOur group tackles diverse challenges — from\nobject detection\nand\nscene understanding\nto\n3D perception\n— using large-scale, real-world in-house datasets and\nstate-of-the-art deep learning models\n.\n\\n\nWhat will your job look like:\nDevelop and train neural networks\nfor complex perception tasks in real-world driving environments.\nDesign\nand analyze deep learning pipelines\n, from data to deployment.\nCollaborate\nwith algorithm, software, and data"
+          },
+          {
+            "company": "Mobileye",
+            "title": "Outstanding Graduate Algorithm Developer - Vision Localization Group",
+            "url": "https://jobs.eu.lever.co/mobileye/83eaec09-649e-4ea6-b6c8-ace482eb2f59",
+            "location": "Ramat Gan, Israel",
+            "experience": "Outstanding graduate / entry-level algorithm developer",
+            "text_snippet": "Our vision Localization group is responsible for accurately localizing the vehicle on a high-definition 3D map with centimeter-level precision using surround camera systems to enable autonomous driving. Our work combines advanced geometric reasoning, scene understanding, and large-scale mapping to solve one of the core challenges of autonomous vehicles in complex real-world environments.\nThe role involves developing algorithmic and deep learning solutions that integrate mathematical optimization, computer vision, and 3D geometry. We work with modern neural network architectures including Trans"
+          },
+          {
+            "company": "Logica-it",
+            "title": "מפתח/ת תוכנה",
+            "url": "https://logica-it.com/jobs/22148308/",
+            "location": "ירושלים",
+            "experience": "Allows academic students starting from 2nd year or equivalent training",
+            "text_snippet": "הזדמנות להצטרף לתפקיד מפתח תוכנה העוסק בפיתוח ובפתרונות מידע ונתונים.\nמה בתפקיד?\nפיתוח תוכנה ויישום פתרונות בתחום מערכות המידע.\nעבודה עם נתונים, דוחות וכלי BI.\nתכנון ובנייה של תהליכי ETL ומודלים אנליטיים.\nדרישות חובה\nניסיון עדכני בתפקיד מפתח תוכנה, מהנדס/ת תוכנה, מתכנת/ת, מפתח/ת אפליקציות או תוכניתן/ית.\nלימודים אקדמיים לתואר ראשון במדעי המחשב או בהנדסת תוכנה, החל משנה ב׳ ומעלה, או הכשרה טכנולוגית שקולה.\nאפשרות להכרה גם בתואר רלוונטי אחר, הנדסאות מחשבים או טכנולוגיה, קורסים מתקדמים במערכות מידע או ניסיון טכנולוגי ביחידה טכנולוגית.\nיתרון משמעותי\nניסיון בכתיבת שאילתות SQL ובאופטימיזציית ביצועים.\n"
+          },
+          {
+            "company": "IBM",
+            "title": "Research LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab Internship Be'Er Sheva, IL",
+            "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141838&source=WEB_Search_NA",
+            "location": "Be'Er Sheva, Israel",
+            "experience": "MSC/PHD Student Position / Internship",
+            "text_snippet": "At IBM Research, you will work alongside experienced researchers on real technological challenges at the cutting edge of AI. You'll gain hands-on experience, build in-demand technical and professional skills, and contribute to meaningful projects in a collaborative, team-based environment.\n\n We are seeking a student to join the IBM Research lab in Beer Sheva and help us build the next generation of AI: Granite Switch. Build AI models like you build software.\n\n Our work is open source: [1] https://github.com/generative-computing/granite-switch\n\n In this role, you will train and evaluate LLM ada"
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 17
+      },
+      "demoted_false_positives": [],
+      "conclusions": "ריצת הזחילה הניבה תוצאות טובות עם 293 סריקות מוצלחות מתוך 358 חברות, אך נרשמו צווארי בקבוק משמעותיים: 65 כשלונות סריקה (בעיקר שגיאות 403 וחסימות SPA כמו באמזון, אינטל ואלביט), וכן סינון גבוה מאוד של 179 משרות עקב דרישות ניסיון ו-83 משרות עקב שער מיקום (למשל משרות בחו״ל שזוהו בטעות או עמודים גלובליים).",
+      "recommendations": [
+        "יש לשפר את מנגנון הטיפול בדפי SPA וחסימות 403 (הגורמות לאובדן חברות גדולות כמו אינטל ואמזון) באמצעות שילוב טוב יותר של Playwright ורוטציית User-Agents.",
+        "יש לחדד את סינון שער המיקום (Location Gate) כדי למנוע מראש סריקה של עמודים כלליים (כגון עמודי קריירה גלובליים של EY ו-Intuit) המייצרים עומס מיותר.",
+        "מומלץ לבحון את דוגמאות הדחייה של ניסיון (כגון משרות שדרשו 3+ שנים) כדי לוודא שאלגוריתם ה-AI אינו פוסל בטעות משרות פתוחות המוכנות להתפשר על פחות שנות ניסיון."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת פיתוח Siebel CRM במרכז, מתאימה לדרישות התפקיד והניסיון."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת סטודנט בחיפה/הרצליה (Formal Verification student), תואם 0-2 שנות ניסיון."
+        },
+        {
+          "job_index": 3,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת סטודנט נוספת לאימות פורמלי בחיפה/הרצליה, תואם דרישות."
+        },
+        {
+          "job_index": 4,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת סטודנט (Camera System Student) בהרצליה, תואם 0-2 שנות ניסיון."
+        },
+        {
+          "job_index": 5,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת Junior Design Verification Engineer בחיפה/הרצליה, מתאימה לג'וניורים."
+        },
+        {
+          "job_index": 6,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת Junior Design Verification Engineer נוספת בהרצליה/חיפה, מתאימה לג'וניורים."
+        },
+        {
+          "job_index": 7,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת AI Engineer בתל אביב ללא דרישת ניסיון מינימלית גבוהה, תואם טווח 0-2."
+        },
+        {
+          "job_index": 8,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת סטודנט באוטומציה (Automation Engineer - Student) ברמת גן."
+        },
+        {
+          "job_index": 9,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת פיתוח תוכנה בתל אביב הפתוחה גם לג'וניורים במסגרת משרה רב-דרגתית."
+        },
+        {
+          "job_index": 10,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת AI Algorithm Engineer במובלאיי הדורשת 2 שנות ניסיון (גבול עליון של הטווח המותר)."
+        },
+        {
+          "job_index": 11,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת סטודנט לפיתוח אלגוריתמים במובלאיי בירושלים."
+        },
+        {
+          "job_index": 12,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת Data & ML Engineer במובלאיי ברמת גן הדורשת 2 שנות ניסיון."
+        },
+        {
+          "job_index": 13,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת Deep Learning Algorithm Developer במובלאיי ברמת גן ללא דרישת ניסיון מינימלית."
+        },
+        {
+          "job_index": 14,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת בוגר תואר שני (M.Sc. Graduate) לפיתוח אלגוריתמים במובלאיי בירושלים."
+        },
+        {
+          "job_index": 15,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "Record": "Approved",
+          "reason": "משרת בוגר מצטיין לפיתוח אלגוריתמים במובלאיי ברמת גן."
+        },
+        {
+          "job_index": 16,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "משרת מפתח/ת תוכנה בירושלים הפתוחה לסטודנטים משנה ב' ומעלה."
+        },
+        {
+          "job_index": 17,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": true,
+          "reason": "התמחות מחקר לסטודנט לתואר שני/שלישי בבאר שבע (IBM Research)."
+        }
+      ],
+      "audit_status": "completed"
+    }
+  ]
+}
